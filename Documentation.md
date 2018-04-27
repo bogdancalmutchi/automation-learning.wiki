@@ -1,5 +1,3 @@
-# Brief documentation
-
 ### Spring @Component annotation
 Spring can automatically scan a package for beans if component scanning is enabled. Here’s the simple way to do that with Java configuration:
 
